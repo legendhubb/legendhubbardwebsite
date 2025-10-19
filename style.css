@@ -1,0 +1,100 @@
+/* === Global Styling === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: black;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* === Starry Background Video === */
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;          /* video stays behind content */
+  filter: brightness(0.3); /* dims the video for readability */
+}
+
+/* === Navbar === */
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.4);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(6px);
+}
+
+nav a {
+  color: #ffb6ff;
+  margin: 0 20px;
+  text-decoration: none;
+  font-size: 1.1em;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #66ffcc;
+  text-shadow: 0 0 10px #66ffcc;
+}
+
+/* === Section Layout === */
+section {
+  padding: 160px 10% 80px 10%; /* spacing from navbar and bottom */
+  text-align: center;
+  position: relative; /* ensures section content is above video */
+  z-index: 1;
+}
+
+/* === Headings === */
+h1 {
+  color: #ffffff;
+  text-shadow: 0 0 10px #ffb6ff, 0 0 20px #66ffcc;
+  margin-bottom: 20px; /* space between header and paragraph */
+}
+
+/* === Paragraphs === */
+p {
+  margin-top: 10px;
+  line-height: 1.6;
+  font-size: 1.1em;
+}
+
+/* === Buttons === */
+button, .btn {
+  background-color: #66ffcc;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 40px; /* moves button below text */
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+  background-color: #ffb6ff;
+  box-shadow: 0 0 20px #ffb6ff;
+}
+
+/* === Footer === */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #bbb;
+  font-size: 0.9em;
+}
